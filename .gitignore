@@ -1,0 +1,17 @@
+# Data: DREAMT is restricted-access on PhysioNet and must not be committed
+*.csv
+*.zip
+*.edf
+data/
+
+# MATLAB
+*.asv
+*.mex*
+*.autosave
+slprj/
+codegen/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
