@@ -14,6 +14,8 @@ Our idea was to use the accelerometer as a witness. If the wrist was moving, tha
 
 This was our final project for BME 130 (Signals and Systems) at UC Irvine. We were a team of six.
 
+**My part:** I helped with the research, analyzed the results, and proposed the future improvements (keeping the P and T waves by setting the R-peaks aside before a wider band-pass).
+
 ## How it works
 
 1. **Score every 1-second window three ways:** ECG amplitude spikes, high-frequency ECG noise (25 to 45 Hz), and accelerometer motion.
